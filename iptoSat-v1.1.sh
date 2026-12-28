@@ -15,7 +15,7 @@ rm -rf /tmp/*.tar.gz >/dev/null 2>&1
 #config
 plugin=IP2SAT
 version=1.1
-url=https://raw.githubusercontent.com/Ham-ahmed/0612/refs/heads/main/iptosat.tar.gz
+url=https://raw.githubusercontent.com/tarek1902/iptosat/refs/heads/main/iptosat.tar.gz
 package=/var/volatile/tmp/$plugin-$version.tar.gz
 
 #download & install
@@ -32,10 +32,10 @@ if [ $extract -eq 0 ]; then
 echo "#########################################################"
 echo "#                 Installation Complete!                #"
 echo "#                  Enjoy with plugin!                   #"
-echo "#                 MagicPanelMax v12.0                   #"
+echo "#                 hi                   #"
 echo "#             Enigma2 restart is required               #"
-echo "#        .::UPLOADED BY  >>>>   HAMDY_AHMED::.          #"
-echo "#     https://www.facebook.com/share/g/18qCRuHz26/      #"
+echo "#        .::UPLOADED BY  >>>>   tarek-hanfy::.          #"
+echo "#     https://www.facebook.com      #"
 echo "#########################################################"
 echo "#                                                       #"
 echo "#   >>> Enigma2 has NOT been restarted automatically.  #"
